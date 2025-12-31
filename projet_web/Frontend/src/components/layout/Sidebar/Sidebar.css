@@ -1,0 +1,92 @@
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 250px;
+    height: 100vh;
+    background-color: var(--primary-color, #007bff);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 1rem;
+    box-shadow: 2px 0 6px rgba(0, 0, 0, 0.15);
+    transition: left 0.3s ease;
+    z-index: 1000;
+}
+
+.sidebar.open {
+    left: 0;
+}
+
+.sidebar h2 {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin-bottom: 1rem;
+}
+
+.sidebar a {
+    display: block;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.sidebar a:hover,
+.sidebar a[aria-current="page"] {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.main-content {
+    transition: margin-left 0.3s ease;
+    padding: 2rem;
+    margin-left: 0;
+}
+
+.sidebar.open+.main-content {
+    margin-left: 250px;
+}
+
+.sidebar-toggle {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 1100;
+    background-color: var(--primary-color, #007bff);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.6rem 0.9rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+body.dark-mode .sidebar {
+    background-color: #1f1f1f;
+    color: #eee;
+}
+
+body.dark-mode .sidebar a {
+    color: #eee;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 220px;
+    }
+    .sidebar.open+.main-content {
+        margin-left: 0;
+    }
+}

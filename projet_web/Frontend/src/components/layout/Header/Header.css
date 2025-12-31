@@ -1,0 +1,67 @@
+/* Header styles */
+
+.header {
+    position: relative;
+    background-color: var(--primary-color);
+    color: white;
+    padding: var(--spacing);
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.header-title {
+    text-align: center;
+}
+
+.header-title h1 {
+    font-size: var(--font-size-title);
+    margin-bottom: 0.25rem;
+}
+
+.header-title p {
+    font-weight: 500;
+    margin: 0;
+}
+
+.sidebar-toggle {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 1100;
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.4rem 0.6rem;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.theme-btn {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 0.4rem 0.6rem;
+    cursor: pointer;
+    font-size: 0.9rem;
+    border-radius: 6px;
+}
+
+.theme-btn:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+@media (max-width: 768px) {
+    .header-title h1 {
+        font-size: 1.4rem;
+    }
+    .sidebar-toggle {
+        font-size: 1rem;
+    }
+}
